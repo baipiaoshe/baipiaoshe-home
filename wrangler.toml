@@ -14,7 +14,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "baipiaoshe-home"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "71d96b0c-47ad-4c63-bf92-13847127be98"
 
 [observability.logs]
 enabled = true
