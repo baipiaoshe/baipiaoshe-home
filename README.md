@@ -14,12 +14,10 @@ baipiaoshe.xyz 主页的自托管版本。原站由 Nameslink AI 建站生成（
 已部署：Worker `baipiaoshe-home`，预览 https://baipiaoshe-home.evanwang2049.workers.dev
 D1 `baipiaoshe-home`（APAC，id 已写入 cloudflare.config.ts / wrangler.toml），inquiries 表已建。
 
-重新部署：
-
-```bash
-npm install
-npx cf deploy
-```
+自动发布已接好（2026-12-28）：Cloudflare Workers Builds 连接本 repo，
+push 到 main 自动构建部署（构建 `npm ci --ignore-scripts`、部署 `npx cf deploy`，
+非生产分支预览关闭）。手动部署：`npm install && npx cf deploy`。
+合作表单已实测：POST /api/inquiries 写入 D1 成功，测试数据已删除。
 
 自定义域名已绑定（2026-12-28）：baipiaoshe.xyz 与 www.baipiaoshe.xyz 均指向本 Worker
 （原 Nameslink/阿里云 CDN 的 CNAME 已删除：apex -> baipiaoshe.xyz.w.kunlungem.com、
