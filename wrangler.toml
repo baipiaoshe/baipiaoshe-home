@@ -1,0 +1,20 @@
+name = "baipiaoshe-home"
+main = "src/worker.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# 合作表单存储（D1）。database_id 在创建数据库后填入：
+#   npx wrangler d1 create baipiaoshe-home
+#   npx wrangler d1 execute baipiaoshe-home --remote --file=schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "baipiaoshe-home"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[observability.logs]
+enabled = true
