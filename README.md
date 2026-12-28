@@ -21,10 +21,10 @@ npm install
 npx cf deploy
 ```
 
-绑定自定义域名（baipiaoshe.xyz / www.baipiaoshe.xyz）：
-在 Cloudflare Dashboard 的 Worker 设置里添加 Custom Domain，
-或在 `wrangler.toml` 增加 `routes` 后重新部署。注意这会把域名解析从
-Nameslink 切到本 Worker，切换前先确认 workers.dev 预览无误。
+自定义域名已绑定（2026-12-28）：baipiaoshe.xyz 与 www.baipiaoshe.xyz 均指向本 Worker
+（原 Nameslink/阿里云 CDN 的 CNAME 已删除：apex -> baipiaoshe.xyz.w.kunlungem.com、
+www -> www.baipiaoshe.xyz.w.cdngslb.com，如需回滚恢复这两条 CNAME 即可）。
+企业邮箱 MX/TXT 记录未动。
 
 ## 查看合作表单提交
 

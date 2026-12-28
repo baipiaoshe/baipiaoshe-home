@@ -5,6 +5,7 @@ export default defineConfig({
 		name: "baipiaoshe-home",
 		compatibilityDate: "2026-06-01",
 		entrypoint: "src/worker.js",
+		domains: ["baipiaoshe.xyz", "www.baipiaoshe.xyz"],
 		workersDev: true,
 		observability: {
 			logs: {
