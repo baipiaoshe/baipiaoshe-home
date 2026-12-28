@@ -37,4 +37,4 @@ npx wrangler d1 execute baipiaoshe-home --remote \
 npm run dev
 ```
 
-<!-- ci-test 2026-12-28 -->
+<!-- ci-test 2026-12-28 authorized -->
