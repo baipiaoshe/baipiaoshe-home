@@ -11,12 +11,14 @@ baipiaoshe.xyz 主页的自托管版本。原站由 Nameslink AI 建站生成（
 
 ## 部署（Cloudflare Workers）
 
+已部署：Worker `baipiaoshe-home`，预览 https://baipiaoshe-home.evanwang2049.workers.dev
+D1 `baipiaoshe-home`（APAC，id 已写入 cloudflare.config.ts / wrangler.toml），inquiries 表已建。
+
+重新部署：
+
 ```bash
 npm install
-npx wrangler login
-npx wrangler d1 create baipiaoshe-home   # 把返回的 database_id 填进 wrangler.toml
-npm run db:init                          # 建 inquiries 表
-npm run deploy
+npx cf deploy
 ```
 
 绑定自定义域名（baipiaoshe.xyz / www.baipiaoshe.xyz）：

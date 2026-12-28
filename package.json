@@ -1,1 +1,14 @@
-{"devDependencies":{"wrangler":"4.172.1"},"name":"baipiaoshe-home","private":true,"scripts":{"db:init":"wrangler d1 execute baipiaoshe-home --remote --file=schema.sql","deploy":"wrangler deploy","dev":"wrangler dev"},"type":"module"}
+{
+  "devDependencies": {
+    "cf": "^1.4.0",
+    "wrangler": "4.172.1"
+  },
+  "name": "baipiaoshe-home",
+  "private": true,
+  "scripts": {
+    "db:init": "wrangler d1 execute baipiaoshe-home --remote --file=schema.sql",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "type": "module"
+}
